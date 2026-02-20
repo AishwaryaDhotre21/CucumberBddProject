@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
-<suite name="CucumberSuite" verbose="1" parallel="methods" thread-count="3">
+<suite name="CucumberSuite" verbose="1" parallel="tests" thread-count="4">
     <test name="CucumberTests">
         <classes>
             <!-- Runs the TestNG Cucumber runner class -->

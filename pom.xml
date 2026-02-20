@@ -63,6 +63,13 @@
             <scope>compile</scope>
         </dependency>
 
+        <!-- ExtentReports core reporter (used by our ExtentManager) -->
+        <dependency>
+            <groupId>com.aventstack</groupId>
+            <artifactId>extentreports</artifactId>
+            <version>5.0.9</version>
+        </dependency>
+
         <dependency>
             <groupId>org.testng</groupId>
             <artifactId>testng</artifactId>

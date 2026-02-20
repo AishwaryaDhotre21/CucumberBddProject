@@ -8,7 +8,8 @@ import org.testng.annotations.DataProvider;
         features=("src/test/resources/AppFeatures"),
         glue={"org.shopcart.demo.com.appStepDefination",
                 "org.shopcart.demo.com.appHooks"},
-        plugin={"pretty","html:target/CucumberReports/report.html"}
+        plugin={"pretty","html:target/CucumberReports/report.html",
+                "org.shopcart.demo.com.appHooks.CucumberExtentReporter"}
 )
 public class MyTestRunnerWithTestNG extends AbstractTestNGCucumberTests {
 
