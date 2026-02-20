@@ -7,6 +7,7 @@ import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
 import java.time.Duration;
+import io.github.bonigarcia.wdm.WebDriverManager;
 
 public final class DriverFactory {
 
@@ -20,6 +21,9 @@ public final class DriverFactory {
 
     public static WebDriver getDriver() {
         if (tlDriver.get() == null) {
+            // Ensure driver binary is available
+            WebDriverManager.chromedriver().setup();
+
             ChromeOptions options = new ChromeOptions();
             // You can tune options here if needed (headless, disable-gpu, etc.)
             WebDriver driver = new ChromeDriver(options);

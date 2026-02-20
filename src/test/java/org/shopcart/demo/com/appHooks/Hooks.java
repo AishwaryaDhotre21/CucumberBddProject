@@ -16,4 +16,15 @@ public class Hooks {
         // Quit ONLY here
         DriverFactory.quitDriver();
     }
+
+    // Add a JVM shutdown hook to flush the ExtentReports once all tests complete
+    static {
+        Runtime.getRuntime().addShutdownHook(new Thread(() -> {
+            try {
+                ExtentManager.getExtent().flush();
+            } catch (Exception e) {
+                // ignore
+            }
+        }));
+    }
 }
